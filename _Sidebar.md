@@ -1,7 +1,13 @@
-** Plugins ** 
+**Nameless Admin**
 
-* [Creating a plugin] (https://github.com/FilteringEnabled/NamelessAdmin/wiki/CreatingAPlugin)
-* [Send notification] (https://github.com/FilteringEnabled/NamelessAdmin/wiki/SendANotification)
-* [Get a player] (https://github.com/FilteringEnabled/NamelessAdmin/wiki/GetAPlayer)
-* [Adding a plugin] (https://github.com/FilteringEnabled/NamelessAdmin/wiki/AddingAPlugin)
+* **<a href="https://github.com/FilteringEnabled/NamelessAdmin/wiki/Home">Home</a>**
 
+**Plugins**
+
+* **<a href="https://github.com/FilteringEnabled/NamelessAdmin/wiki/AddingAPlugin">Adding a plugin</a>**
+
+* **<a href="https://github.com/FilteringEnabled/NamelessAdmin/wiki/CreatingAPlugin">Creating a plugin</a>**
+
+* **<a href="https://github.com/FilteringEnabled/NamelessAdmin/wiki/GetAPlayer">Get a player</a>**
+
+* **<a href="https://github.com/FilteringEnabled/NamelessAdmin/wiki/SendANotification">Send notification</a>**
