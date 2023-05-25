@@ -3,11 +3,11 @@
 Its very simple to do this, here is an example
 
 ```lua
-cmd.add({"test1"}, {"test1", "Test number 1"}, function()
+cmd.add({"test1"}, {"test1", "test number 1"}, function()
 print("Test 1 ran")
 end)
 
-cmd.add({"test2"}, {"test2", "Test number 2"}, function()
+cmd.add({"test2"}, {"test2", "test number 2"}, function()
 print("Test 2 ran")
 end)
 ```
